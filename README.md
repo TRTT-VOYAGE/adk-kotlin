@@ -5,6 +5,12 @@
 [![r/agentdevelopmentkit](https://img.shields.io/badge/Reddit-r%2Fagentdevelopmentkit-FF4500?style=flat&logo=reddit&logoColor=white)](https://www.reddit.com/r/agentdevelopmentkit/)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/google/adk-kotlin)
 
+🥇 ১. adk-kotlin - ⭐ 344 stars!
+Updated 11 minutes ago!
+ADK-এর Kotlin ভার্সন!
+মানে Android-এও AI Agent বানাইতে পারবা!
+Python + TypeScript + Kotlin = 3 ভাষায় ADK!
+
 <html>
     <h2 align="center">
       <img src="https://raw.githubusercontent.com/google/adk-python/main/assets/agent-development-kit.png" width="256"/>
